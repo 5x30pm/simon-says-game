@@ -35,19 +35,66 @@ h1 {
 .purple {
     background-color: #819ff9;
 }
+
 .red {
     background-color: #d95980;
 }
+
 .yellow {
     background-color: #f99b45;
 }
+
 .green {
     background-color: #63aa60;
 }
 
-.gameFlash{
+.gameFlash {
     background-color: #fff;
 }
-.userFlash{
+
+.userFlash {
     background-color: #555;
 }
+
+.input {
+    margin: 2rem auto 0;
+    display: none;
+    width: fit-content;
+}
+
+.dis-none {
+    display: none !important;
+}
+
+#for-phone {
+    border: 0;
+    outline: 0;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.9);
+    padding: 0.5rem 1rem;
+    border-radius: 0.3rem;
+}
+
+@media(max-width:1000px) {
+    .input {
+        display: block;
+    }
+}
+
+@media(max-width:600px) {
+    .container {
+        grid-template-columns: 150px 150px;
+        grid-template-rows: 150px 150px;
+    }
+
+    .input {
+        display: block;
+    }
+}
+
+@media(max-width:350px) {
+    .container {
+        grid-template-columns: 100px 100px;
+        grid-template-rows: 100px 100px;
+    }
+}
+
