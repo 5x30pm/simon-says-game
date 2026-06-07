@@ -6,12 +6,14 @@ let level = 0;
 
 let btns = ['red', 'yellow', 'green', 'purple'];
 let h2 = document.querySelector("h2");
+let inpBox = document.querySelector(".input");
 
 document.addEventListener("keypress", () => {
     if (gameStarted == false) {
         console.log("Game Started!!");
         gameStarted = true;
 
+        inpBox.classList.add("dis-none");
         levelUp();
     }
 
@@ -60,6 +62,7 @@ function checkAns(indx) {
         console.log("game over");
         h2.innerHTML = `Game Over! Your Score is <b>${level}</b>. <br> Press Any Key to start`;
 
+        inpBox.classList.remove("dis-none");
         document.querySelector('body').style.backgroundColor = "red";
         setTimeout(() => {
             document.querySelector('body').style.backgroundColor = "white";
