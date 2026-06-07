@@ -14,6 +14,7 @@ document.addEventListener("keypress", () => {
         gameStarted = true;
 
         inpBox.classList.add("dis-none");
+        inpBox.firstChild.value = '';
         levelUp();
     }
 
